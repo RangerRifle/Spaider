@@ -74,7 +74,7 @@ class _MyHomePageState extends State<MyHomePage> {
       ),
       backgroundColor: UI_BLACK[500],
       body: Center(
-          child: TextButton(
+          /*child: TextButton(
               style: TextButton.styleFrom(
                 foregroundColor: Colors.blue,
               ),
@@ -83,13 +83,13 @@ class _MyHomePageState extends State<MyHomePage> {
                   context: context,
                   builder: (BuildContext context) => Dialog(
                     child: Padding(
-                      padding: const EdgeInsets.all(8.0),
+                      padding: const EdgeInsets.all(8.0),*/
                       child: Column(
                         mainAxisSize: MainAxisSize.min,
-//                  mainAxisAlignment: MainAxisAlignment.center,
+                        mainAxisAlignment: MainAxisAlignment.center,
                         children: <Widget>[
-                          const Text('Menu'),
-                          const SizedBox(height: 15),
+                          //const Text('Menu'),
+                          //const SizedBox(height: 15),
                           TextButton(
                             onPressed: () {
                               Navigator.pop(context);
@@ -143,12 +143,13 @@ class _MyHomePageState extends State<MyHomePage> {
                         ],
                       ),
                     ),
-                  ),
-                );
-              },
-              child: const Text('Menu')
-          )
-      ),
-    );
+                  );
+                 // ),
+                //);
+              }
+              //child: const Text('Menu')
+          //)
+      //),
+    //);
   }
-}
+//}
